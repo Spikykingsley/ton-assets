@@ -5,4 +5,8 @@ symbol: MUT
 decimals: 9
 websites:
   - "https://mutagen-ninja-mining.vercel.app"
+social:
+  - "https://t.me/MutagenMUT"
+  - "https://t.me/MutagenMUTPayouts"
+  - "https://t.me/Ninjaa_zbot"
 image: "https://raw.githubusercontent.com/Spikykingsley/ton-assets/add-mutagen-jetton/jettons/mutagen.png"
